@@ -76,8 +76,7 @@ class Calculator:
             raise ValueError("Cannot divide by zero")
         return a / b
 
-    # TODO: Implement modulo operation
-       def modulo(self, a, b):
+        def modulo(self, a, b):
         """Calculate a modulo b.
 
         Args:
