@@ -11,8 +11,6 @@ class InvalidInputException(Exception):
 class Calculator:
     """Calculator class providing basic arithmetic operations."""
 
-
-
     def add(self, a, b):
         """Add two numbers.
 
@@ -76,7 +74,7 @@ class Calculator:
             raise ValueError("Cannot divide by zero")
         return a / b
 
-        def modulo(self, a, b):
+    def modulo(self, a, b):
         """Calculate a modulo b.
 
         Args:
