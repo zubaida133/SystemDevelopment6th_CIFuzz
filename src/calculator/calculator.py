@@ -64,7 +64,7 @@ class Calculator:
             b: Denominator
 
         Returns:
-            Quotient of a and b
+            Quotient of a divided by b
 
         Raises:
             InvalidInputException: If any input is outside valid range
@@ -88,6 +88,6 @@ class Calculator:
             InvalidInputException: If any input is outside valid range
             ValueError: If b is zero
         """
-         if b == 0:
+        if b == 0:
             raise ValueError("Cannot modulo by zero")
         return a % b
